@@ -16,7 +16,7 @@ jobs:
           java-version: '17'
 
       - name: Extract project
-        run: unzip DailyOrderManager_Android_Project.zip -d android-project
+        run: unzip ScootyBunnyDailyOrder-Source.zip -d android-project
 
       - name: Build APK
         run: cd android-project && gradle assembleDebug
